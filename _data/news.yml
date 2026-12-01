@@ -10,6 +10,13 @@
 #   where: optional, where that is, shown after the link (e.g. Discord)
 #   changes: optional, a list of fixes, one group per map ("Global" for the whole server):
 #            - { map: M02, items: ["...", "..."] }  (map: a map's name shows as a chip)
+- date: "01-12-2026"
+  title: "New Co-Op map:"
+  map: Field
+  text: "Field is an older map that ReKoil made in 2014. It never made it beyond the test server because it didn't work with the client scripts of the time. SarahDX took a look at it and only had to change a single script so the vehicles move; apart from that it was fully working. As usual it's in the rotation twice for the time being."
+  by: Dethdeath
+  link: "https://discord.com/channels/1319786814227222678/1319809182689656883/1575654728342446201"
+  where: Discord
 - date: "23-11-2026"
   title: "Skirmish remake & various fixes:"
   map: Skirmish00

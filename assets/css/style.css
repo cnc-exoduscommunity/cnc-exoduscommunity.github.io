@@ -1658,8 +1658,16 @@ html[data-debug] li.objective-missing { color: #ff3b30; }
 .news-changes { margin: 0.1rem 0 0.35rem; padding: 0 0.7rem 0 2.1rem; }
 .news-changes > li { margin: 0.25rem 0; }
 .news-changes ul { margin: 0.15rem 0 0; padding-left: 1.2rem; }
-.news-text-end { padding-top: 0; }
-.news-text-end:empty { display: none; }
 /* "Updated" (a map remade or changed a lot): like New, in violet. */
 .badge-updated { --bp: #b88cff; --bp-bg: rgba(30, 14, 52, 0.88); --bp-text: #dcc6ff; --bp-glow: rgba(184, 140, 255, 0.5); }
 [data-theme="light"] .badge-updated { --bp-bg: #f1e8ff; --bp-text: #5a2d9a; --bp: #8a55d6; }
+/* News: the last line, always on its own: who announced it and a button to the announcement. */
+.news-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.7rem; margin: 0; padding: 0 0.7rem 0.6rem; }
+.news-link { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.12rem 0.55rem; border: 1px solid var(--border-soft); border-radius: 3px; background: var(--code-bg); color: var(--link);
+  font-family: "Oswald", "Arial Narrow", Impact, sans-serif; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.news-link:hover { border-color: var(--link); background: var(--row-hover); }
+.news-where { padding: 0 0.3rem; border-radius: 2px; background: rgba(255, 255, 255, 0.08); }
+.news-link.is-discord { border-color: #5865f2; background: rgba(88, 101, 242, 0.18); color: #c9cdff; }
+.news-link.is-discord .news-where { background: #5865f2; color: #fff; }
+.news-link.is-discord:hover { background: rgba(88, 101, 242, 0.32); }
+[data-theme="light"] .news-link.is-discord { background: #eceeff; color: #3c45b8; }

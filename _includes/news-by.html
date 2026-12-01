@@ -1,2 +1,3 @@
-{%- comment %} Who announced a news item and the link to it. {% endcomment -%}
-{% if include.item.by %} <span class="news-by">- {{ include.item.by }}</span>{% endif %}{% if include.item.link %} <a href="{{ include.item.link }}" rel="noopener" target="_blank">Full announcement</a>{% if include.item.where %} ({{ include.item.where }}){% endif %}{% endif %}
+{%- comment %} The last line of a news item: who announced it, and a button to the full
+announcement (where: says where it is, e.g. Discord). {% endcomment -%}
+{% if include.item.by %}<span class="news-by">- {{ include.item.by }}</span>{% endif %}{% if include.item.link %}<a class="news-link{% if include.item.where == 'Discord' %} is-discord{% endif %}" href="{{ include.item.link }}" rel="noopener" target="_blank" title="Open the full announcement{% if include.item.where %} on {{ include.item.where }}{% endif %}">Full announcement{% if include.item.where %} <span class="news-where">{{ include.item.where }}</span>{% endif %}<span aria-hidden="true"> &#8599;</span></a>{% endif %}

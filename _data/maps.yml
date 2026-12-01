@@ -20,11 +20,15 @@
   description: Custom map
   image_credit: renegadeviewer
   faction: GDI
-- name: Glacier_Flying
-  description: Original multiplayer map, changed to allow co-op
+- name: Skirmish00
+  description: Multiplayer Practice / Offline Skirmish mode, rebuilt for co-op
+  note: "Played on the map `Under`"
   image_credit: renegadeviewer
-  faction: Nod
-  new: "09-11-2026"
+  faction: GDI
+  updated: "23-11-2026"
+- name: Field
+  description: Custom map by ReKoil (2014), made to work again by SarahDX
+  new: "01-12-2026"
 - name: City
   description: Original multiplayer map, changed to allow co-op
   image_credit: renegadeviewer
@@ -74,13 +78,14 @@
   image_credit: renegadeviewer
   faction: Nod
 - name: Glacier_Flying
-  again: true
-- name: Skirmish00
-  description: Multiplayer Practice / Offline Skirmish mode, rebuilt for co-op
-  note: "Played on the map `Under`"
+  description: Original multiplayer map, changed to allow co-op
   image_credit: renegadeviewer
-  faction: GDI
-  updated: "23-11-2026"
+  faction: Nod
+  new: "09-11-2026"
+- name: Skirmish00
+  again: true
+- name: Field
+  again: true
 - name: M00_Tutorial
   description: Tutorial
   note: Campaign training level
@@ -127,8 +132,6 @@
   ingame_date: "11-08-2025 22:12"
   faction: GDI
   image_credit: renegadeviewer
-- name: Skirmish00
-  again: true
 - name: M07
   description: "Mission 8: Obelisk of Oppression"
   ingame_credit: ryanturner
