@@ -28,6 +28,7 @@
   updated: "23-11-2026"
 - name: Field
   description: Custom map by ReKoil (2014), made to work again by SarahDX
+  faction: Nod
   new: "01-12-2026"
 - name: City
   description: Original multiplayer map, changed to allow co-op

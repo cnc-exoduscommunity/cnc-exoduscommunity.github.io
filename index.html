@@ -231,11 +231,11 @@ sections:
                 </span>
                 {%- include map-icons-debug.html -%}
                 <code>{{ map.name }}</code></a>
-              {%- include map-badge.html map=map -%}
               {%- else -%}
               {%- include map-icons-debug.html -%}
               <code>{{ map.name }}</code>
               {%- endif -%}
+              {%- include map-badge.html map=map -%}
             </span>
             {%- if map.objectives %}
             <ol class="map-objectives" hidden>
