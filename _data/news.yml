@@ -1,5 +1,5 @@
 # Short news shown in the Message Of The Day box on the home page, newest first.
-# The newest NEWS_SHOWN (2) are shown; older ones stay here as a record.
+# All are shown, the newest open and the rest folded (click to open). Delete old ones when the box gets long.
 #   date:  dd-mm-yyyy
 #   title: one line
 #   map:   optional, a map's name (as in _data/maps.yml), shown after the title as a map chip

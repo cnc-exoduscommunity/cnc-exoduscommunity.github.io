@@ -20,7 +20,7 @@ sections:
     {%- if site.data.news and site.data.news.size > 0 %}
     {%- comment %} The newest news (_data/news.yml), short. {% endcomment %}
     <div class="news" aria-label="News">
-      {%- for item in site.data.news limit: 2 %}
+      {%- for item in site.data.news %}
       <details class="news-item"{% if forloop.first %} open{% endif %}>
         {%- assign news_map = nil %}{% if item.map %}{% assign news_map = site.data.maps | where: "name", item.map | first %}{% endif %}
         <summary><span class="badge-pulse badge-news"><span class="badge-dot" aria-hidden="true"></span>News</span><span class="news-date">{% include long-date.html date=item.date %}</span><span class="news-title">{{ item.title }}</span>{% if item.map %}<a class="map-chip" href="?map={{ item.map | url_encode }}" title="Open the map preview"><code>{{ item.map }}</code></a>{% include map-badge.html map=news_map %}{% endif %}</summary>
