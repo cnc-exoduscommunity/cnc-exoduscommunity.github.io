@@ -1,0 +1,25 @@
+{
+  "online": true,
+  "hostname": "! Exodus Co-Op",
+  "hostport": "4852",
+  "mapname": "ttm1",
+  "numplayers": 2,
+  "maxplayers": 36,
+  "timeleft": "2.26.30",
+  "players": [
+    {
+      "name": "EWU",
+      "team": "GDI",
+      "score": 779,
+      "ping": 0
+    },
+    {
+      "name": "Sintonic",
+      "team": "GDI",
+      "score": 4646,
+      "ping": 0
+    }
+  ],
+  "teams": [],
+  "checked_at": "2026-12-19T11:40:29Z"
+}
