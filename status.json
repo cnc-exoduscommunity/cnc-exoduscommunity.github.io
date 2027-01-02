@@ -1,0 +1,37 @@
+{
+  "online": true,
+  "hostname": "! Exodus Co-Op",
+  "hostport": "4852",
+  "mapname": "M03",
+  "numplayers": 4,
+  "maxplayers": 36,
+  "timeleft": "1.40.36",
+  "players": [
+    {
+      "name": "Fluggy",
+      "team": "GDI",
+      "score": 4190,
+      "ping": 48
+    },
+    {
+      "name": "Doenermaschine",
+      "team": "GDI",
+      "score": 154,
+      "ping": 27
+    },
+    {
+      "name": "-2D--Kill--Bill-",
+      "team": "GDI",
+      "score": 338,
+      "ping": 51
+    },
+    {
+      "name": "bosko",
+      "team": "GDI",
+      "score": 628,
+      "ping": 44
+    }
+  ],
+  "teams": [],
+  "checked_at": "2027-01-02T21:45:18Z"
+}
